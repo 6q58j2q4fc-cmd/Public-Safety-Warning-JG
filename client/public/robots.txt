@@ -1,0 +1,29 @@
+# robots.txt for Public Safety Warning - James Govin
+# Controls search engine crawler access and specifies sitemap location
+
+# Allow all search engines to crawl the entire site
+User-agent: *
+Allow: /
+
+# Specify the sitemap location
+Sitemap: https://james-govin-warning.manus.space/sitemap.xml
+
+# Crawl delay (optional - allows servers to breathe)
+# Crawl-delay: 1
+
+# Disallow specific paths if needed (currently none)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Allow specific bots for better indexing
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
