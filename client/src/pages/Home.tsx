@@ -476,10 +476,18 @@ export default function Home() {
       {/* Footer */}
       <footer className="py-6 bg-background border-t border-border">
         <div className="container">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6 mb-6">
             <div className="flex items-center gap-2">
               <AlertTriangle className="w-5 h-5 text-warning" />
               <span className="font-display text-sm text-warning">PUBLIC SAFETY WARNING</span>
+            </div>
+            <div className="flex items-center gap-6 text-xs">
+              <a href="/privacy-policy" className="text-muted-foreground hover:text-warning transition-colors">
+                Privacy Policy
+              </a>
+              <a href="/terms-of-use" className="text-muted-foreground hover:text-warning transition-colors">
+                Terms of Use
+              </a>
             </div>
             <div className="text-muted-foreground text-xs text-center md:text-right">
               <p>Broward County, Florida</p>
