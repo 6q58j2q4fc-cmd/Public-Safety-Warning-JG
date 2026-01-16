@@ -11,7 +11,7 @@ import TermsOfUse from "./pages/TermsOfUse";
 function Router() {
   return (
     <Switch>
-      <Route path={"="} component={Home} />
+      <Route path={"/"} component={Home} />
       <Route path={"/privacy-policy"} component={PrivacyPolicy} />
       <Route path={"/terms-of-use"} component={TermsOfUse} />
       <Route path={"/404"} component={NotFound} />
